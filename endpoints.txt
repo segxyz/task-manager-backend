@@ -1,0 +1,9 @@
+API Endpoints
+
+POST /api/tasks → create task
+
+GET /api/tasks → get all tasks
+
+PUT /api/tasks/:id → update task
+
+DELETE /api/tasks/:id → delete task
